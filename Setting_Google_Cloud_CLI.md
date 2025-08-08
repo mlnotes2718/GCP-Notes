@@ -288,7 +288,7 @@ Need to run the following code:
 gcloud auth application-default login
 ```
 
-After going through the login process, you will received the an image similar to the one above when it is successful.
+After going through the login process, you will received the an image similar to the one above when it is successful. **Make sure you check all the boxes.**
 
 Next switch back to your terminal.
 
